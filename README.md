@@ -118,5 +118,5 @@ https://juejin.cn/post/6981374562877308936
 
 ## 📧 联系
 - 印客学院官网: http://encodestudio.cn
-- encode byelide https://github.com/encode-studio-fe/encode-byelide
-- GitHub: https://github.com/encode-studio-fe
+- encode byelide https://github.com/encode-studio-fe-web/encode-byelide
+- GitHub: https://github.com/encode-studio-fe-web
